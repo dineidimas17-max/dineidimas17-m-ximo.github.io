@@ -1,1 +1,1 @@
-# dineidimas17-m-ximo.github.io
+# dineidimas17-mximo.github.io
